@@ -22,6 +22,10 @@ The improved concept therefore:
 | [docs/01-validation.md](docs/01-validation.md) | Market evidence, competitive landscape, what is and isn't differentiated, risk register, and a concrete 90-day validation plan with success criteria |
 | [docs/02-improved-concept.md](docs/02-improved-concept.md) | The sharpened concept: beachhead ICP, positioning, Pulse Score design principles, source-of-truth engine, action loop as the moat, legal guardrails |
 | [docs/03-mvp-and-roadmap.md](docs/03-mvp-and-roadmap.md) | Trimmed MVP scope, tiered integration rollout, pricing and go-to-market, phased roadmap to the long-term vision |
+| [docs/04-design-plan.md](docs/04-design-plan.md) | Product & UX design plan: design principles, information architecture, core flows, screen-by-screen specs, Pulse Score visualization system, design system foundations, content/legal copy rules, accessibility |
+| [docs/05-prototyping-plan.md](docs/05-prototyping-plan.md) | Prototyping strategy: P0–P3 fidelity ladder, recommended stack and architecture, synthetic-data strategy, demo script, week-by-week milestones, testing/instrumentation, scope guardrails |
+
+**Current phase:** design & prototyping — docs 04 and 05 are the executable plan for building the prototype.
 
 ## The one-sentence pitch (revised)
 
